@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WHO ARE YOU?</title>
+  <!-- Fonts -->
+  <link href="https://fonts.cdnfonts.com/css/thegoodmonolith" rel="stylesheet">
+  <link href="https://fonts.cdnfonts.com/css/climate-crisis" rel="stylesheet">
+  <link href="https://fonts.cdnfonts.com/css/pixelify-sans" rel="stylesheet">
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <!-- Landing Page -->
+    <section id="home" class="active">
+      <h1 class="main-heading">WHO ARE YOU?</h1>
+      <p class="intro">
+        Have you ever wondered why you respond to situations the way you do? Are you naturally <b>assertive</b>, sometimes <b>aggressive</b>, or more <b>submissive</b>? Take our quiz and uncover your personality style!
+      </p>
+      <button id="startBtn" class="btn">Start Quiz</button>
+    </section>
+
+    <!-- Quiz Page -->
+    <section id="quiz">
+      <div class="quiz-box">
+        <div id="progress">Question 1 of 5</div>
+        <h2 id="question">Question will appear here</h2>
+        <div class="options">
+          <button class="option" data-value="0">0 - Totally False</button>
+          <button class="option" data-value="1">1 - Occasionally True</button>
+          <button class="option" data-value="2">2 - Often True</button>
+          <button class="option" data-value="3">3 - Totally True</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Result Page -->
+    <section id="result">
+  <h2>Your Personality Result</h2>
+  <p id="resultText"></p>
+  <img id="characterImg" src="" alt="Character" />
+
+  <div id="traitInfo">
+    <div class="traits-block">
+      <h3>Character Traits</h3>
+      <ul id="traitsList"></ul>
+    </div>
+    <div class="traits-block">
+      <h3>How to Improve</h3>
+      <ul id="improveList"></ul>
+    </div>
+  </div>
+
+  <button id="restartBtn" class="btn">Restart Quiz</button>
+  <div id="signature">
+    <img src="profiles.png" alt="My Profile" id="profilePic">
+    <p>Made by Ajay</p>
+  </div>
+</section>
+  </div>
+
+  <!-- Full-screen overlay for transition -->
+  <div id="transitionOverlay"></div>
+
+  <!-- JS -->
+  <script src="https://cdn.jsdelivr.net/npm/animejs@3.2.1/lib/anime.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

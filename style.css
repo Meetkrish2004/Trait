@@ -1,0 +1,142 @@
+/* General */
+body {
+  margin: 0;
+  font-family: 'TheGoodMonolith', sans-serif;
+  background: #f9f9f9;
+  color: #222;
+  transition: background 0.5s, color 0.5s;
+}
+.container {
+  max-width: 800px;
+  margin: auto;
+  padding: 20px;
+  text-align: center;
+}
+section {
+  display: none;
+}
+section.active {
+  display: block;
+  animation: fadeIn 0.5s ease-in-out;
+}
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Headings */
+.main-heading {
+  font-family: 'Climate Crisis', sans-serif;
+  font-size: 3rem;
+  margin-bottom: 20px;
+}
+h2 {
+  font-family: 'Pixelify Sans', sans-serif;
+  margin-bottom: 15px;
+}
+
+/* Buttons */
+.btn, .option {
+  background: #461544;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  margin: 10px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: transform 0.2s, background 0.3s;
+}
+.btn:hover, .option:hover {
+  background: #e46e1b;
+  transform: scale(1.07);
+}
+
+/* Quiz */
+.quiz-box {
+  background: #f6f1f7;
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+.options {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Result */
+#resultText {
+  font-size: 1.2rem;
+  margin: 20px 0;
+}
+#characterImg {
+  max-width: 200px;
+  margin: 20px 0;
+}
+
+/* Signature */
+#signature {
+  margin-top: 50px;
+  text-align: right;
+  opacity: 0.75;
+}
+#signature img {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  border: 3px solid #333;
+  margin-bottom: 10px;
+}
+#signature p {
+  font-size: 18px;
+  color: #555;
+  font-weight: bold;
+  margin-top: 4px;
+}
+
+/* Full-screen overlay for transition */
+#transitionOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: white;
+  clip-path: circle(0% at 50% 50%);
+  z-index: 9999;
+  pointer-events: none;
+}
+
+/* Traits Blocks */
+#traitInfo {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin-top: 2rem;
+  flex-wrap: wrap;
+}
+
+.traits-block {
+  background: #fff3e0;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  width: 300px;
+  text-align: left;
+}
+
+.traits-block h3 {
+  margin-bottom: 10px;
+  font-size: 1.2rem;
+  color: #461544;
+}
+
+.traits-block ul {
+  padding-left: 20px;
+}
+
+.traits-block li {
+  margin-bottom: 6px;
+  font-size: 0.95rem;
+}
